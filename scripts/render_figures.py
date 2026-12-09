@@ -94,7 +94,7 @@ def warm():
     w,m=(value(e,a,"median_steps",c,unit="steps") for a in ["weight","mean"])
     reached=[int(value(e,a,"reached",c,unit="count")) for a in ("weight","mean","random")]
     f=Figure(2,"Weight reaches the same loss in fewer steps",
-             "WarmStart · median training steps to 1.35 BPB · lower is better",
+             "WarmStart · median training steps to 1.35 nats/byte · lower is better",
              f"Weight initialization {w:.0f} steps; mean weights {m:.0f}; random initialization did not reach the threshold by step 300.",410)
     s=f.axis(250,300,555,0,320,[0,50,100,150,200,250,300],top=146)
     for name,val,y,col,count in [("Weight initialization",w,165,TEAL,reached[0]),("Mean weights",m,214,SLATE,reached[1])]:

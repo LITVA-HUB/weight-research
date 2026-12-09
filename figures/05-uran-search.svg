@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="427" viewBox="0 0 900 427" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">More search did not improve URAN</title><desc id="description">200,000 screened, 32 fully re-evaluated, and one finalist on the dev gate. The finalist scored 47.09 AP versus the 48.59 baseline.</desc>
+<rect x="0.000" y="0.000" width="900.000" height="427.000" fill="#ffffff" rx="15"/>
+<rect x="0.000" y="0.000" width="900.000" height="8.000" fill="#08786c" rx="0"/>
+<text x="36" y="44" text-anchor="start" font-size="13" fill="#08786c" font-weight="700">WEIGHT RESEARCH   /   FIGURE 05</text>
+<text x="36" y="82" text-anchor="start" font-size="30" fill="#172a39" font-weight="700">More search did not improve URAN</text>
+<text x="36" y="109" text-anchor="start" font-size="16" fill="#41596a" font-weight="400">Weight proposes patch coefficients; a cheap score screens them before full AP evaluation</text>
+<rect x="36.000" y="142.000" width="255.000" height="109.000" fill="#edf5f5" rx="11"/>
+<text x="52" y="179" text-anchor="start" font-size="31" fill="#08786c" font-weight="700">200,000</text>
+<text x="52" y="211" text-anchor="start" font-size="17" fill="#172a39" font-weight="700">Proposals screened</text>
+<text x="52" y="233" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">Approximate score only</text>
+<text x="305" y="201" text-anchor="middle" font-size="18" fill="#637988" font-weight="400">→</text>
+<rect x="320.000" y="142.000" width="255.000" height="109.000" fill="#edf5f5" rx="11"/>
+<text x="336" y="179" text-anchor="start" font-size="31" fill="#08786c" font-weight="700">32</text>
+<text x="336" y="211" text-anchor="start" font-size="17" fill="#172a39" font-weight="700">Full rescoring</text>
+<text x="336" y="233" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">Separate 230-photo split</text>
+<text x="589" y="201" text-anchor="middle" font-size="18" fill="#637988" font-weight="400">→</text>
+<rect x="604.000" y="142.000" width="255.000" height="109.000" fill="#fff2ec" rx="11"/>
+<text x="620" y="179" text-anchor="start" font-size="31" fill="#ae4a21" font-weight="700">1</text>
+<text x="620" y="211" text-anchor="start" font-size="17" fill="#172a39" font-weight="700">Finalist tested</text>
+<text x="620" y="233" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">300-photo development set</text>
+<text x="36" y="292" text-anchor="start" font-size="13" fill="#08786c" font-weight="700">FULL AP ON DEVELOPMENT SPLIT ↑</text>
+<text x="36" y="333" text-anchor="start" font-size="27" fill="#172a39" font-weight="700">Baseline 48.59 AP</text>
+<text x="341" y="333" text-anchor="start" font-size="27" fill="#ae4a21" font-weight="700">Finalist 47.09 AP</text>
+<text x="712" y="333" text-anchor="start" font-size="26" fill="#ae4a21" font-weight="700">−1.49 AP</text>
+<line x1="36.000" y1="372.000" x2="864.000" y2="372.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="36" y="398" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">These are search trials, not separately trained models. No improvement on this holdout.</text>
+</svg>

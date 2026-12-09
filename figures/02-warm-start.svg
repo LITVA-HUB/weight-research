@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Weight reaches the same loss in fewer steps</title><desc id="description">Weight initialization 80 steps; mean weights 150; random initialization did not reach the threshold by step 300.</desc>
+<rect x="0.000" y="0.000" width="900.000" height="410.000" fill="#ffffff" rx="15"/>
+<rect x="0.000" y="0.000" width="900.000" height="8.000" fill="#08786c" rx="0"/>
+<text x="36" y="44" text-anchor="start" font-size="13" fill="#08786c" font-weight="700">WEIGHT RESEARCH   /   FIGURE 02</text>
+<text x="36" y="82" text-anchor="start" font-size="30" fill="#172a39" font-weight="700">Weight reaches the same loss in fewer steps</text>
+<text x="36" y="109" text-anchor="start" font-size="16" fill="#41596a" font-weight="400">WarmStart · median training steps to 1.35 BPB · lower is better</text>
+<line x1="250.000" y1="146.000" x2="250.000" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="250.0" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">0</text>
+<line x1="336.719" y1="146.000" x2="336.719" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="336.71875" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">50</text>
+<line x1="423.438" y1="146.000" x2="423.438" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="423.4375" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">100</text>
+<line x1="510.156" y1="146.000" x2="510.156" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="510.15625" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">150</text>
+<line x1="596.875" y1="146.000" x2="596.875" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="596.875" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">200</text>
+<line x1="683.594" y1="146.000" x2="683.594" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="683.59375" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">250</text>
+<line x1="770.312" y1="146.000" x2="770.312" y2="306.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="770.3125" y="326" text-anchor="middle" font-size="13" fill="#41596a" font-weight="400">300</text>
+<line x1="250.000" y1="300.000" x2="805.000" y2="300.000" stroke="#41596a" stroke-width="1"/>
+<text x="36" y="171" text-anchor="start" font-size="17" fill="#172a39" font-weight="700">Weight initialization</text>
+<rect x="250.000" y="153.000" width="138.750" height="23.000" fill="#08786c" rx="4"/>
+<text x="400.75" y="171" text-anchor="start" font-size="17" fill="#08786c" font-weight="700">80  ·  9/9 reached</text>
+<text x="36" y="220" text-anchor="start" font-size="17" fill="#172a39" font-weight="700">Mean weights</text>
+<rect x="250.000" y="202.000" width="260.156" height="23.000" fill="#637988" rx="4"/>
+<text x="522.15625" y="220" text-anchor="start" font-size="17" fill="#637988" font-weight="700">150  ·  9/9 reached</text>
+<text x="36" y="269" text-anchor="start" font-size="17" fill="#172a39" font-weight="700">Random initialization</text>
+<line x1="250.000" y1="263.000" x2="770.312" y2="263.000" stroke="#637988" stroke-width="1"/>
+<circle cx="770.3125" cy="263" r="7" fill="#ae4a21"/>
+<rect x="466.000" y="246.000" width="258.000" height="26.000" fill="#ffffff" rx="5"/>
+<text x="483" y="264" text-anchor="start" font-size="15" fill="#ae4a21" font-weight="700">0/9 reached by step 300</text>
+<line x1="36.000" y1="355.000" x2="864.000" y2="355.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="36" y="381" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">1.88× as many steps for mean weights. Excludes the cost of training Weight.</text>
+</svg>

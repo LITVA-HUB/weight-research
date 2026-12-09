@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif">
+<title id="title">URAN: one face image, two output types</title><desc id="description">URAN input is one RGB face photo. The visual encoder emits features for nine presence scores and five coarse localization maps.</desc>
+<rect x="0.000" y="0.000" width="900.000" height="430.000" fill="#ffffff" rx="15"/>
+<rect x="0.000" y="0.000" width="900.000" height="8.000" fill="#08786c" rx="0"/>
+<text x="36" y="44" text-anchor="start" font-size="13" fill="#08786c" font-weight="700">WEIGHT RESEARCH   /   FIGURE 06</text>
+<text x="36" y="82" text-anchor="start" font-size="30" fill="#172a39" font-weight="700">URAN: one face image, two output types</text>
+<text x="36" y="109" text-anchor="start" font-size="16" fill="#41596a" font-weight="400">Computer vision • the face and marks below are illustrative, not model predictions</text>
+<rect x="36.000" y="136.000" width="218.000" height="232.000" fill="#edf5f5" rx="12"/>
+<text x="53" y="163" text-anchor="start" font-size="13" fill="#08786c" font-weight="700">01  /  INPUT</text>
+<ellipse cx="145" cy="248" rx="50" ry="62" fill="#eed8c1" stroke="#794d3d" stroke-width="2"/>
+<path d="M95 237 Q96 184 144 185 Q188 183 195 232 Q179 200 157 204 Q122 220 95 237Z" fill="#3c3742"/>
+<path d="M112 241 Q120 235 128 241 M160 241 Q168 235 176 241 M145 245 L140 264 L150 264 M129 280 Q145 288 160 280" stroke="#794d3d" fill="none" stroke-width="2" stroke-linecap="round"/>
+<circle cx="116" cy="262" r="3.8" fill="#ae4a21"/>
+<circle cx="122" cy="268" r="3.8" fill="#ae4a21"/>
+<circle cx="169" cy="269" r="3.8" fill="#ae4a21"/>
+<circle cx="176" cy="262" r="3.8" fill="#ae4a21"/>
+<circle cx="162" cy="275" r="3.8" fill="#ae4a21"/>
+<text x="145" y="332" text-anchor="middle" font-size="16" fill="#172a39" font-weight="700">RGB face image</text>
+<text x="275" y="261" text-anchor="middle" font-size="22" fill="#637988" font-weight="400">→</text>
+<rect x="298.000" y="159.000" width="225.000" height="182.000" fill="#eef3f8" rx="12"/>
+<text x="317" y="186" text-anchor="start" font-size="13" fill="#385fa7" font-weight="700">02  /  MODEL</text>
+<text x="317" y="220" text-anchor="start" font-size="22" fill="#172a39" font-weight="700">Visual encoder</text>
+<text x="317" y="251" text-anchor="start" font-size="15" fill="#41596a" font-weight="400">Extracts face features</text>
+<text x="317" y="274" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">Mono branch: one encoder</text>
+<text x="317" y="306" text-anchor="start" font-size="14" fill="#08786c" font-weight="700">Weight may propose a patch.</text>
+<text x="545" y="261" text-anchor="middle" font-size="22" fill="#637988" font-weight="400">→</text>
+<rect x="566.000" y="136.000" width="298.000" height="232.000" fill="#edf5f5" rx="12"/>
+<text x="586" y="163" text-anchor="start" font-size="13" fill="#08786c" font-weight="700">03  /  OUTPUTS</text>
+<text x="586" y="198" text-anchor="start" font-size="20" fill="#172a39" font-weight="700">Presence scores</text>
+<text x="586" y="221" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">How likely a visible feature is</text>
+<text x="586" y="242" text-anchor="start" font-size="14" fill="#08786c" font-weight="700">9 features</text>
+<line x1="586.000" y1="258.000" x2="843.000" y2="258.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="586" y="288" text-anchor="start" font-size="20" fill="#172a39" font-weight="700">Coarse zone maps</text>
+<text x="586" y="310" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">Where the visual signal is</text>
+<text x="586" y="332" text-anchor="start" font-size="14" fill="#08786c" font-weight="700">5 features • 64 × 64 grid</text>
+<line x1="36.000" y1="375.000" x2="864.000" y2="375.000" stroke="#d7e3ea" stroke-width="1"/>
+<text x="36" y="401" text-anchor="start" font-size="14" fill="#41596a" font-weight="400">Research image analysis only. The output is not a diagnosis or lesion-level segmentation.</text>
+</svg>

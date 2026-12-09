@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference these experiments, please cite this research archive and the commit you used."
+title: "Weight Research: experiments in neural network weight generation"
+type: software
+authors:
+  - name: "LITVA-HUB"
+repository-code: "https://github.com/LITVA-HUB/weight-research"
+url: "https://github.com/LITVA-HUB/weight-research"
+abstract: "Research archive containing experiment protocols, aggregate benchmark measurements, and figure-generation scripts for neural network weight generation, initialization, and targeted weight patches."

@@ -901,3 +901,56 @@ URAN,selector audit,hard_weighted,Spearman rho,-0.0406891496,correlation,archive
 URAN,selector audit,hard_weighted,Spearman rho,-0.1352639296,correlation,archived/extra_dev_photos,32,Apex/experiments/weight-agent/medical-selector-audit-v2/audit.json,
 URAN,GPU loop,fold_a,macro_zone_ap64,53.9184507895,AP points,development,215,Apex/experiments/weight-uran-gpu-loop-v1/report.json,v26 unchanged
 URAN,GPU loop,fold_b,macro_zone_ap64,51.9925525823,AP points,development,238,Apex/experiments/weight-uran-gpu-loop-v1/report.json,v26 unchanged
+Weight,Qwen bank ablation,official base,score,2.222,nat/token,Qwen2.5 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,official base,score,3.37,nat/token,Qwen2.5 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,official base,score,2.298,nat/token,Qwen3 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,official base,score,3.441,nat/token,Qwen3 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,mean weights,score,2.221,nat/token,Qwen2.5 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,mean weights,score,3.478,nat/token,Qwen2.5 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,mean weights,score,2.474,nat/token,Qwen3 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,mean weights,score,3.897,nat/token,Qwen3 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,previous Weight300,score,2.211,nat/token,Qwen2.5 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,previous Weight300,score,3.443,nat/token,Qwen2.5 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,previous Weight300,score,2.569,nat/token,Qwen3 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,previous Weight300,score,4.004,nat/token,Qwen3 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch on 300,score,2.209,nat/token,Qwen2.5 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch on 300,score,3.452,nat/token,Qwen2.5 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch on 300,score,2.562,nat/token,Qwen3 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch on 300,score,4.014,nat/token,Qwen3 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,Weight100 tuned Qwen only,score,2.234,nat/token,Qwen2.5 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,Weight100 tuned Qwen only,score,3.485,nat/token,Qwen2.5 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,Weight100 tuned Qwen only,score,2.579,nat/token,Qwen3 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,Weight100 tuned Qwen only,score,4.016,nat/token,Qwen3 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch Qwen only,score,2.232,nat/token,Qwen2.5 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch Qwen only,score,3.483,nat/token,Qwen2.5 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch Qwen only,score,2.629,nat/token,Qwen3 Stories,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen bank ablation,scratch Qwen only,score,4.085,nat/token,Qwen3 Wikipedia,,Weight/v2/weight_public_ablation.py,rounded audit comparison
+Weight,Qwen3 v25-v26 smoke,v25,score,2.511,nat/token,Stories,,Weight/v2/weight_public_qwen_smoke.py,distinct protocol from bank ablation
+Weight,Qwen3 v25-v26 smoke,v25,score,3.942,nat/token,Wikipedia,,Weight/v2/weight_public_qwen_smoke.py,distinct protocol from bank ablation
+Weight,Qwen3 v25-v26 smoke,v26,score,2.567,nat/token,Stories,,Weight/v2/weight_public_qwen_smoke.py,distinct protocol from bank ablation
+Weight,Qwen3 v25-v26 smoke,v26,score,3.974,nat/token,Wikipedia,,Weight/v2/weight_public_qwen_smoke.py,distinct protocol from bank ablation
+Weight,Flow feedback,text feedback,score,2.086,BPB,held hybrid layouts,,Weight/v2/WeightForgeTrajectory,rounded published comparison
+Weight,Flow feedback,transition hint,score,2.227,BPB,held hybrid layouts,,Weight/v2/WeightForgeTrajectory,rounded published comparison
+Weight,Flow feedback,endpoints hint,score,2.238,BPB,held hybrid layouts,,Weight/v2/WeightForgeTrajectory,rounded published comparison
+Weight,Flow feedback,initial,score,2.947,BPB,held hybrid layouts,,Weight/v2/WeightForgeTrajectory,rounded published comparison
+Weight,Flow feedback,previous Weight,score,1.605,BPB,held hybrid layouts,,Weight/v2/WeightForgeTrajectory,rounded published comparison
+Weight,Flow feedback,ordinary training,score,1.511,BPB,held hybrid layouts,,Weight/v2/WeightForgeTrajectory,rounded published comparison
+Weight,ForgeBlocks,global2,score,1.622,BPB,held hybrid layouts,,Weight/v2/WeightForgeBlocks,"two seeds; equal time, different step count"
+Weight,ForgeBlocks,block2,score,1.629,BPB,held hybrid layouts,,Weight/v2/WeightForgeBlocks,"two seeds; equal time, different step count"
+Weight,ForgeBlocks,global8,score,1.63,BPB,held hybrid layouts,,Weight/v2/WeightForgeBlocks,"two seeds; equal time, different step count"
+Weight,ForgeBlocks,block8,score,1.639,BPB,held hybrid layouts,,Weight/v2/WeightForgeBlocks,"two seeds; equal time, different step count"
+Weight,Large donors,Weight,score,125,correct answers,Olmicro 275M N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Large donors,Weight,score,163,correct answers,Olmicro 1.4B N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Large donors,early checkpoint,score,121,correct answers,Olmicro 275M N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Large donors,early checkpoint,score,161,correct answers,Olmicro 1.4B N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Large donors,official final,score,124,correct answers,Olmicro 275M N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Large donors,official final,score,161,correct answers,Olmicro 1.4B N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Large donors,linear predictor,score,119,correct answers,Olmicro 275M N=256,,Weight/v2/WeightBankFresh/gated_weight,local runtime; not noise-to-weights
+Weight,Direct size pilot,direct Weight,score,8.32,reported error,Pythia 31M direct protocol,,Weight/v2/pythia31_fullbank_10m.json,not a standard task accuracy
+Weight,Direct size pilot,official,score,3.3,reported error,Pythia 31M direct protocol,,Weight/v2/pythia31_fullbank_10m.json,not a standard task accuracy
+Weight,Arithmetic and codec,Weight weights only,score,36,correct answers,synthetic exact-match N=2943,,Weight/v2/WeightArithmetic,method variants; see report
+Weight,Arithmetic and codec,Weight with task feedback,score,29,correct answers,synthetic exact-match N=2943,,Weight/v2/WeightArithmetic,method variants; see report
+Weight,Arithmetic and codec,ordinary training,score,2833,correct answers,synthetic exact-match N=2943,,Weight/v2/WeightArithmetic,method variants; see report
+Weight,Arithmetic and codec,Weight with blockwise codec,score,55,correct answers,synthetic exact-match N=2943,,Weight/v2/WeightArithmetic,method variants; see report
+Weight,Arithmetic compression control,uncompressed,score,924,correct answers,synthetic exact-match N=981,,Weight/v2/WeightArithmetic,matched model before/after compression
+Weight,Arithmetic compression control,PCA-12 reconstruction,score,11,correct answers,synthetic exact-match N=981,,Weight/v2/WeightArithmetic,matched model before/after compression
